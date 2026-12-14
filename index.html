@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мої улюблені фільми</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- theme.js без defer: встановлює тему ще до показу сторінки, щоб не було «спалаху» світлої теми -->
+    <script src="theme.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body id="top">
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#top" class="logo">Мої улюблені фільми</a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#fantasy" class="nav__link">Фантастика</a></li>
+                    <li><a href="#drama" class="nav__link">Драма</a></li>
+                    <li><a href="#comedy" class="nav__link">Комедія</a></li>
+                    <li><a href="#action" class="nav__link">Екшн</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" type="button" aria-label="Темна тема" aria-pressed="false">
+                <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">🌙</span>
+                <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀️</span>
+            </button>
+            <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero__title">Мої улюблені фільми</h1>
+                <p class="hero__text">Добірка фільмів, які я люблю переглядати знову і знову. Обирай жанр у меню вгорі.</p>
+            </div>
+        </section>
+
+        <!-- Фантастика -->
+        <section id="fantasy" class="genre genre--fantasy">
+            <div class="container">
+                <h2 class="genre__title">Фантастика</h2>
+                <div class="cards">
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/arrival.jpg" alt="Постер фільму «Прибуття»" class="card__img" loading="lazy">
+                            <span class="card__year">2016</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Прибуття</h3>
+                            <p class="card__meta">Режисер: Дені Вільнев</p>
+                            <p class="card__text">Лінгвістка намагається зрозуміти мову загадкових прибульців.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США, Канада</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>116 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Емі Адамс, Джеремі Реннер, Форест Вітакер</dd></div>
+                                </dl>
+                                <p class="details__text">Коли в різних куточках Землі з'являються загадкові космічні кораблі, військові залучають лінгвістку Луїзу Бенкс, щоб встановити контакт із прибульцями. Поки напруга між державами зростає, вона шукає спосіб зрозуміти незнайому мову й дізнатися, навіщо гості прибули на Землю.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/inception.webp" alt="Постер фільму «Початок»" class="card__img" loading="lazy">
+                            <span class="card__year">2010</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Початок</h3>
+                            <p class="card__meta">Режисер: Крістофер Нолан</p>
+                            <p class="card__text">Команда фахівців проникає у сни, щоб викрасти абовкласти ідею.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США, Велика Британія</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>148 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Леонардо Ді Капріо, Джозеф Гордон-Левітт, Елліот Пейдж, Том Гарді</dd></div>
+                                </dl>
+                                <p class="details__text">Дом Кобб — фахівець із викрадення секретів зі снів. Йому пропонують майже неможливе завдання: не викрасти думку, а навпаки,вкласти її у свідомість людини. Для цього Кобб збирає команду й вирушає у багаторівневий світ сновидінь, де межа між реальністю та уявою стає дедалі тоншою.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/martian.webp" alt="Постер фільму «Марсіянин»" class="card__img" loading="lazy">
+                            <span class="card__year">2015</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Марсіянин</h3>
+                            <p class="card__meta">Режисер: Рідлі Скотт</p>
+                            <p class="card__text">Астронавт, залишений на Марсі, шукає спосіб повідомити Землю, що він живий.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США, Велика Британія</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>141 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Метт Деймон, Джессіка Честейн, Чіветел Еджіофор, Джефф Деніелс</dd></div>
+                                </dl>
+                                <p class="details__text">Після потужної марсіанської бурі команда евакуюється, помилково вважаючи астронавта Марка Вотні загиблим. Насправді він вижив і залишився сам на планеті з обмеженими запасами. Використовуючи наукові знання, винахідливість і почуття гумору, Марк намагається протриматися до порятунку.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/edge-of-tomorrow.webp" alt="Постер фільму «На межі майбутнього»" class="card__img" loading="lazy">
+                            <span class="card__year">2014</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">На межі майбутнього</h3>
+                            <p class="card__meta">Режисер: Даг Лайман</p>
+                            <p class="card__text">Військовий потрапляє у часову петлю під час боротьби з прибульцями.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США, Канада</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>113 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Том Круз, Емілі Блант, Білл Пекстон, Брендан Глісон</dd></div>
+                                </dl>
+                                <p class="details__text">Під час війни з інопланетними загарбниками майор Вільям Кейдж опиняється у часовій петлі: після кожної загибелі він знову прокидається на початку того самого дня. Разом із досвідченою бійчинею Рітою Вратаскі він поступово вчиться використовувати повторення, щоб змінити хід подій.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Драма -->
+        <section id="drama" class="genre genre--drama">
+            <div class="container">
+                <h2 class="genre__title">Драма</h2>
+                <div class="cards">
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/whiplash.webp" alt="Постер фільму «Одержимість»" class="card__img" loading="lazy">
+                            <span class="card__year">2014</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Одержимість</h3>
+                            <p class="card__meta">Режисер: Демієн Шазелл</p>
+                            <p class="card__text">Молодий барабанщик прагне стати видатним музикантом під керівництвом вимогливого викладача.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>106 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Майлз Теллер, Дж. К. Сіммонс, Пол Райзер</dd></div>
+                                </dl>
+                                <p class="details__text">Ендрю навчається у престижній музичній консерваторії й мріє стати одним із найкращих джазових барабанщиків. Його помічає диригент Терренс Флетчер, відомий надзвичайно жорсткими методами викладання. Їхні непрості стосунки змушують Ендрю замислитися, якою ціною дається прагнення до досконалості.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/beautiful-mind.webp" alt="Постер фільму «Ігри розуму»" class="card__img" loading="lazy">
+                            <span class="card__year">2001</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Ігри розуму</h3>
+                            <p class="card__meta">Режисер: Рон Говард</p>
+                            <p class="card__text">Талановитий математик намагається поєднати наукову роботу з особистим життям.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>135 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Рассел Кроу, Дженніфер Коннеллі, Ед Гарріс, Пол Беттані</dd></div>
+                                </dl>
+                                <p class="details__text">Математик Джон Неш вирізняється блискучим розумом і прагне зробити відкриття, яке змінить науку. Та з часом його сприйняття реальності стає дедалі складнішим випробуванням. Підтримка дружини та власна наполегливість допомагають йому пройти довгий шлях.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/pursuit-happyness.webp" alt="Постер фільму «У гонитві за щастям»" class="card__img" loading="lazy">
+                            <span class="card__year">2006</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">У гонитві за щастям</h3>
+                            <p class="card__meta">Режисер: Ґабріеле Муччіно</p>
+                            <p class="card__text">Батько-одинак не здається й шукає шанс забезпечити краще майбутнє синові.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>117 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Вілл Сміт, Джейден Сміт, Тенді Ньютон</dd></div>
+                                </dl>
+                                <p class="details__text">Кріс Ґарднер — продавець, який переживає фінансові труднощі й сам виховує маленького сина. Отримавши можливість пройти неоплачуване стажування у брокерській компанії, він мусить упоратися з численними перешкодами. Це історія про наполегливість, відповідальність і підтримку близьких.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/truman-show.webp" alt="Постер фільму «Шоу Трумена»" class="card__img" loading="lazy">
+                            <span class="card__year">1998</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Шоу Трумена</h3>
+                            <p class="card__meta">Режисер: Пітер Вір</p>
+                            <p class="card__text">Звичайний чоловік поступово розуміє, що все його життя може бути телешоу.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>103 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Джим Керрі, Ед Гарріс, Лора Лінні, Ноа Еммеріх</dd></div>
+                                </dl>
+                                <p class="details__text">Трумен Бербанк живе у затишному містечку й не підозрює, що його повсякденність транслюють мільйонам глядачів. Дивні збіги та поведінка знайомих змушують його сумніватися у звичному світі. Трумен починає шукати правду й вирішує сам обрати власне майбутнє.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Комедія -->
+        <section id="comedy" class="genre genre--comedy">
+            <div class="container">
+                <h2 class="genre__title">Комедія</h2>
+                <div class="cards">
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/groundhog-day.webp" alt="Постер фільму «День бабака»" class="card__img" loading="lazy">
+                            <span class="card__year">1993</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">День бабака</h3>
+                            <p class="card__meta">Режисер: Гарольд Реміс</p>
+                            <p class="card__text">Телеведучий знову і знову переживає один і той самий день.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>101 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Білл Мюррей, Енді Мак-Давелл, Кріс Елліотт</dd></div>
+                                </dl>
+                                <p class="details__text">Самозакоханий телеведучий Філ Коннорс приїздить до невеликого містечка висвітлювати свято Дня бабака. Наступного ранку він виявляє, що знову настав той самий день. Повторення змушує Філа переосмислити свої звички, ставлення до людей і власне життя.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/paddington-2.webp" alt="Постер фільму «Пригоди Паддінгтона 2»" class="card__img" loading="lazy">
+                            <span class="card__year">2017</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Пригоди Паддінгтона 2</h3>
+                            <p class="card__meta">Режисери: Пол Кінг</p>
+                            <p class="card__text">Ведмедик Паддінгтон шукає подарунок для тітоньки й опиняється в кумедній халепі.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>Велика Британія, Франція</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>103 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Бен Вішоу, Г'ю Бонневілль, Саллі Гокінс, Г'ю Ґрант</dd></div>
+                                </dl>
+                                <p class="details__text">Паддінгтон оселяється у родині Браунів і стає улюбленцем сусідів. Він хоче придбати особливу книжку-подарунок для тітоньки Люсі, але коли книжку викрадають, ведмедика несправедливо звинувачують. Тепер родина Браунів має допомогти йому знайти справжнього злодія.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/intern.webp" alt="Постер фільму «Стажер»" class="card__img" loading="lazy">
+                            <span class="card__year">2015</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Стажер</h3>
+                            <p class="card__meta">Режисер: Ненсі Маєрс</p>
+                            <p class="card__text">Пенсіонер стає стажером у молодій компанії та знаходить нових друзів.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>121 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Роберт Де Ніро, Енн Гетевей, Рене Руссо</dd></div>
+                                </dl>
+                                <p class="details__text">Сімдесятирічний удівець Бен Віттакер вирішує повернутися до роботи й стає старшим стажером у модній онлайн-компанії. Спочатку колеги не знають, що з ним робити, але спокій, досвід і доброзичливість Бена поступово роблять його важливою частиною команди.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/school-of-rock.webp" alt="Постер фільму «Школа року»" class="card__img" loading="lazy">
+                            <span class="card__year">2003</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Школа року</h3>
+                            <p class="card__meta">Режисер: Річард Лінклейтер</p>
+                            <p class="card__text">Музикант видає себе за вчителя й створює з учнів шкільний рок-гурт.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США, Німеччина</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>110 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Джек Блек, Джоан К'юсак, Майк Вайт, Сара Сілверман</dd></div>
+                                </dl>
+                                <p class="details__text">Після невдачі зі своїм гуртом музикант Дьюї Фінн шукає роботу й випадково влаштовується на заміну вчителя. Помітивши музичні здібності учнів, він перетворює клас на рок-гурт і готує дітей до конкурсу, паралельно допомагаючи їм повірити у власні таланти.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Екшн -->
+        <section id="action" class="genre genre--action">
+            <div class="container">
+                <h2 class="genre__title">Екшн</h2>
+                <div class="cards">
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/mission-impossible-fallout.webp" alt="Постер фільму «Місія неможлива: Фолаут»" class="card__img" loading="lazy">
+                            <span class="card__year">2018</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Місія неможлива: Фолаут</h3>
+                            <p class="card__meta">Режисер: Крістофер Маккворрі</p>
+                            <p class="card__text">Ітан Гант і команда намагаються виправити наслідки невдалої операції.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>147 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Том Круз, Генрі Кавілл, Ребекка Фергюсон, Саймон Пегг</dd></div>
+                                </dl>
+                                <p class="details__text">Після невдалої операції з пошуку викраденого плутонію Ітан Гант і його команда мають випередити небезпечну організацію та запобігти масштабній катастрофі. До місії долучається агент ЦРУ, чиї цілі не завжди збігаються з планами команди.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/top-gun-maverick.webp" alt="Постер фільму «Топ Ґан: Меверік»" class="card__img" loading="lazy">
+                            <span class="card__year">2022</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Топ Ґан: Меверік</h3>
+                            <p class="card__meta">Режисер: Джозеф Косінскі</p>
+                            <p class="card__text">Льотчик-випробувач повертається, щоб підготувати нове покоління пілотів.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>130 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Том Круз, Майлз Теллер, Дженніфер Коннеллі, Джон Гемм</dd></div>
+                                </dl>
+                                <p class="details__text">Після багатьох років служби Піт Мітчелл, відомий як Меверік, повертається до елітної льотної школи. Йому доручають підготувати молодих пілотів до надзвичайно складного завдання. Серед них — син його давнього товариша, і це змушує Меверіка зіткнутися з минулим.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/bourne-identity.webp" alt="Постер фільму «Ідентифікація Борна»" class="card__img" loading="lazy">
+                            <span class="card__year">2002</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Ідентифікація Борна</h3>
+                            <p class="card__meta">Режисер: Даг Лайман</p>
+                            <p class="card__text">Чоловік без пам'яті намагається з'ясувати, ким він є і чому його шукають.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>США, Німеччина, Чехія</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>119 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Метт Деймон, Франка Потенте, Кріс Купер, Клайв Овен</dd></div>
+                                </dl>
+                                <p class="details__text">Невідомого чоловіка знаходять у морі без пам'яті та з загадковими підказками про його минуле. Намагаючись встановити власну особу, він виявляє незвичайні навички й розуміє, що за ним полюють. Разом із Марі він вирушає на пошуки відповідей.</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__poster">
+                            <img src="img/kingsman.webp" alt="Постер фільму «Kingsman: Таємна служба»" class="card__img" loading="lazy">
+                            <span class="card__year">2014</span>
+                        </div>
+                        <div class="card__body">
+                            <h3 class="card__title">Kingsman: Таємна служба</h3>
+                            <p class="card__meta">Режисер: Меттью Вон</p>
+                            <p class="card__text">Молодий хлопець проходить підготовку в секретній шпигунській організації.</p>
+                            <!-- Детальна інформація: прихована, показується в модальному вікні -->
+                            <div class="card__details" hidden>
+                                <dl class="details">
+                                    <div class="details__row"><dt>Країна</dt><dd>Велика Британія, США</dd></div>
+                                    <div class="details__row"><dt>Тривалість</dt><dd>129 хв</dd></div>
+                                    <div class="details__row"><dt>У ролях</dt><dd>Тарон Еджертон, Колін Ферт, Семюел Л. Джексон, Марк Стронг</dd></div>
+                                </dl>
+                                <p class="details__text">Еґґсі — кмітливий хлопець, якому пропонують пройти відбір до незалежної секретної організації. Під керівництвом досвідченого агента Гаррі він навчається працювати в команді й розкриває загрозу, що може вплинути на весь світ.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Мої улюблені фільми</p>
+            <a href="#top" class="footer__up">Нагору ↑</a>
+        </div>
+    </footer>
+
+    <!-- Модальне вікно з описом фільму (заповнюється з картки в script.js) -->
+    <dialog class="modal" aria-labelledby="modal-title">
+        <button class="modal__close" type="button" aria-label="Закрити">&times;</button>
+        <div class="modal__content">
+            <img class="modal__img" alt="">
+            <div class="modal__info">
+                <p class="modal__genre"></p>
+                <h2 class="modal__title" id="modal-title"></h2>
+                <p class="modal__meta"></p>
+                <div class="modal__details"></div>
+            </div>
+        </div>
+    </dialog>
+
+    <a href="#top" class="to-top" aria-label="Прокрутити нагору">↑</a>
+
+</body>
+</html>
